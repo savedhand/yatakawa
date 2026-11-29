@@ -212,6 +212,10 @@ while i < len(d):
         else:
             print(" Hih? : cannot range up from a non-int or a float")
         i+=1
+    elif d[i]=="|":
+        numbers.append("0")
+    elif d[i]=="ؤ":
+        numbers.append("1")
     else:
     	print(f"Huh? : char {i+1} is not a valid command")
     	i+=1
