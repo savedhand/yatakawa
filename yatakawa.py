@@ -216,6 +216,13 @@ while i < len(d):
         numbers.append("0")
     elif d[i]=="ؤ":
         numbers.append("1")
-    else:
+    elif d[i] == "@":
+        try:
+            result = int(numbers[-2]) + (int(numbers[-1]) / 10)
+        except (TypeError, ValueError):
+            print("Huh? : FloatError")
+        else:
+            numbers.append(result)
+        else:
     	print(f"Huh? : char {i+1} is not a valid command")
     	i+=1
